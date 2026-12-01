@@ -1,0 +1,11 @@
+@EndUserText.label: 'Übung 17 Berechtigungen'
+@MappingRole: true
+define role Z00_R_DEPARTMENT {
+    grant 
+        select
+            on
+                Z00_R_DEPARTMENT
+                    where
+                        (Id) = aspect pfcg_auth(Z00DPMNT,Z00DPMNT,ACTVT = '03');
+                        
+}

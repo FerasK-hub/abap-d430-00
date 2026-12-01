@@ -1,0 +1,11 @@
+@EndUserText.label: 'Departement 171'
+@MappingRole: true
+define role Z00_C_EMPLOYEE_ACCESS_USE {
+    grant
+        select
+            on
+                Z00_C_EMPLOYEE_ACCESS_USE
+                    where
+                        inheriting conditions from entity Z00_C_EMPLOYEE_access;
+                        
+}

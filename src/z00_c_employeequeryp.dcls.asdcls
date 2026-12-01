@@ -1,0 +1,11 @@
+@EndUserText.label: 'Übung 17 Berechtigungen'
+@MappingRole: true
+define role Z00_C_EMPLOYEEQUERYP {
+    grant
+        select
+            on
+                Z00_C_EMPLOYEEQUERYP
+                    where
+                        inheriting conditions from entity Z00_R_Employee;
+                        
+}

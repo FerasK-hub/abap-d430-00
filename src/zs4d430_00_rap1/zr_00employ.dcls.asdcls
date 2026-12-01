@@ -1,0 +1,17 @@
+@EndUserText.label: 'ZR_00EMPLOY'
+@MappingRole: true
+define role ZR_00EMPLOY {
+//  grant select on ZR_00EMPLOY
+//  where TRUE;
+
+grant 
+        select
+            on
+                ZR_00EMPLOY
+                    where
+                        (DepartmentId) = aspect pfcg_auth(Z00DPMNT,Z00DPMNT,ACTVT = '03');
+
+
+
+
+}

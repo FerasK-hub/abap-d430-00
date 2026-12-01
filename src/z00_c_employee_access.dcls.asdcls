@@ -1,0 +1,14 @@
+@EndUserText.label: 'Demo Abbildung 169'
+@MappingRole: true
+define role Z00_C_EMPLOYEE_ACCESS {
+    grant
+        select
+            on
+                Z00_C_EMPLOYEE_ACCESS
+                    where
+//                        DepartmentId = 'ADMIN';    -- 1
+//                        CreatedBy = $SESSION.USER;   -- 2
+                        DepartmentId = 'SALE' and    -- 3
+                        CreatedBy = $SESSION.USER;   -- 3
+                        
+}

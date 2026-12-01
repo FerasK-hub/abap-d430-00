@@ -1,0 +1,8 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZC_00EMPLOY
+    with 
+{
+    @EndUserText.label: 'FirstName CUSTOMER'
+    FirstName;
+    
+}

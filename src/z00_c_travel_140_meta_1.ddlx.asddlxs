@@ -1,0 +1,13 @@
+@Metadata.layer: #CUSTOMER
+annotate view z00_c_travel_140 with
+{
+  @EndUserText.label: 'Agency_Id'
+  @EndUserText.quickInfo: 'Agency_Id Quick'
+  AgencyId;
+  @EndUserText.label: 'Date 1'
+  @EndUserText.quickInfo: 'Date 1 Quick'
+  BeginDate;
+  @EndUserText.label: 'Description'
+  @EndUserText.quickInfo: 'Description Quick'
+  Description;
+}
